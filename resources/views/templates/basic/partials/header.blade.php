@@ -52,7 +52,7 @@
                 <img src="{{ getImage(getFilePath('logoIcon') . '/logo.png') }}" alt="@lang('logo')">
             </a>
             <a href="{{ route('apply.donor') }}"
-                class="mobile-donor-btn btn btn-sm btn--base d-flex d-xl-none align-items-center"><i
+                class="mobile-donor-btn btn btn-md btn--base d-flex d-xl-none align-items-center"><i
                     class="las la-user fs--18px me-2"></i> @lang('Apply as a Donor')</a>
             <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
